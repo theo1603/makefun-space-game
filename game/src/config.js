@@ -1,0 +1,43 @@
+// config.js — every tuning number for Starfall Survey lives here, so the
+// rest of the game reads intent instead of magic numbers. One job: constants.
+export const CONFIG = {
+  worldWidth: 4200,
+  worldHeight: 3200,
+  shipRadius: 14,
+  thrustAccel: 300,
+  maxSpeed: 340,
+  dragPerSecond: 0.22,
+  turnRate: 5.0,
+  autopilotTurnRate: 3.2,
+  fuelCapacity: 100,
+  thrustFuelPerSecond: 5,
+  scanFuelCost: 2,
+  scanSeconds: 1.8,
+  scanRadius: 170,
+  dockRadius: 130,
+  hullMax: 100,
+  asteroidDamage: 14,
+  asteroidBounce: 0.6,
+  refuelPerSecond: 45,
+  repairPerSecond: 20,
+  parSeconds: 420,
+  sitesToSurvey: 7,
+  viewWidth: 1280,
+  viewHeight: 720,
+};
+
+export const COLOURS = {
+  spaceTop: '#050914',
+  spaceBottom: '#0a1030',
+  hudPanel: 'rgba(6, 14, 30, 0.78)',
+  hudBorder: 'rgba(120, 200, 255, 0.35)',
+  hudText: '#cfe9ff',
+  hudDim: '#7fa8c9',
+  hudGold: '#ffd166',
+  hudGreen: '#7dffb0',
+  hudRed: '#ff6b6b',
+  fuel: '#ffb347',
+  hull: '#7dffb0',
+  helium: '#8ef1ff',
+  credits: '#ffd166',
+};
